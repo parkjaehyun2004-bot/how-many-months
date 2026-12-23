@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "education-tutoring-best-math",
+    "path": "수학-과외",
+    "label": "수학 과외",
+    "types": [
+      "tutor",
+      "academy",
+      "platform"
+    ],
+    "aliases": {
+      "콴다": "콴다과외",
+      "칸다과외": "콴다과외",
+      "콴타과외": "콴다과외",
+      "콰ندا 과외": "콴다과외",
+      "콴다과외 (QANDA Tutoring)": "콴다과외",
+      "위시티처": "위시티쳐",
+      "수파자 (Supaja)": "수파자",
+      "웨일온": "네이버 웨일온",
+      "프레플리 (Preply)": "preply.com",
+      "당근 앱": "당근",
+      "당근 (당근마켓 '과외 클래스')": "당근"
+    }
+  },
+  {
+    "slug": "tutoring-services-trusted-ko",
+    "path": "과외",
+    "label": "과외",
+    "types": [
+      "tutor",
+      "academy",
+      "platform"
+    ],
+    "aliases": {
+      "콴다": "콴다과외",
+      "칸다과외": "콴다과외",
+      "콴타과외": "콴다과외",
+      "콰ندا 과외": "콴다과외",
+      "콴다과외 (QANDA Tutoring)": "콴다과외",
+      "위시티처": "위시티쳐",
+      "수파자 (Supaja)": "수파자",
+      "웨일온": "네이버 웨일온",
+      "프레플리 (Preply)": "preply.com",
+      "당근 앱": "당근",
+      "당근 (당근마켓 '과외 클래스')": "당근"
+    }
+  },
+  {
+    "slug": "education-tutoring-best-online",
+    "path": "화상-과외",
+    "label": "화상 과외",
+    "types": [
+      "tutor",
+      "academy",
+      "platform"
+    ],
+    "remote": true,
+    "aliases": {
+      "콴다": "콴다과외",
+      "칸다과외": "콴다과외",
+      "콴타과외": "콴다과외",
+      "콰ندا 과외": "콴다과외",
+      "콴다과외 (QANDA Tutoring)": "콴다과외",
+      "위시티처": "위시티쳐",
+      "수파자 (Supaja)": "수파자",
+      "웨일온": "네이버 웨일온",
+      "프레플리 (Preply)": "preply.com",
+      "당근 앱": "당근",
+      "당근 (당근마켓 '과외 클래스')": "당근"
+    }
+  },
+  {
+    "slug": "education-languages-best-general-4",
+    "path": "아이-영어-앱",
+    "label": "아이 영어 앱",
+    "types": [
+      "platform"
+    ],
+    "aliases": {
+      "옥스퍼드 리딩트리": "옥스포드 리딩트리 (ORT) 앱",
+      "요미몬 똑똑한 낱말카드": "요미몬 낱말카드",
+      "요미몬 똑똑한 낱말카드 (실물 카드 제품)": "요미몬 낱말카드",
+      "요미몬 앱": "요미몬 낱말카드"
+    }
+  },
+  {
+    "slug": "education-best-general-6",
+    "path": "초등-학습-앱",
+    "label": "초등 학습 앱",
+    "types": [
+      "platform"
+    ],
+    "aliases": {
+      "듀올링고 for Kids": "듀오링고 키즈",
+      "밀크T (아이스크림에듀)": "밀크T",
+      "천재교육 밀크T (Milk T)": "밀크T",
+      "엘리하이 (메가스터디교육)": "엘리하이",
+      "엠베스트 엘리하이 스마트러닝": "엘리하이",
+      "홀링 (수학 학습 앱)": "홀링",
+      "싱크싱크 (Think!Think!)": "씽크씽크",
+      "똑똑수학": "똑똑! 수학탐험대",
+      "프로디지 매스": "Prodigy Math",
+      "프로리지 수학": "Prodigy Math",
+      "스크래치 주니어": "ScratchJr"
+    }
+  }
+]
